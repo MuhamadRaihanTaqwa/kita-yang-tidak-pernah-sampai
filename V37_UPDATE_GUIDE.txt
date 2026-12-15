@@ -1,0 +1,23 @@
+R. / Memoirs — V37 Fullscreen Fix
+
+Extract this patch into the ROOT of your existing GitHub repository:
+kita-yang-tidak-pernah-sampai
+
+Allow replacement of these two files:
+1. stories/kita-yang-tidak-pernah-sampai/index.html
+2. sw.js
+
+Then:
+1. Open GitHub Desktop.
+2. Confirm those two files appear under Changes.
+3. Commit with message: Fix fullscreen handler V37.
+4. Click Push origin.
+5. Wait until GitHub Pages deployment succeeds.
+6. Close the installed R. / Memoirs PWA completely and open it again.
+
+The Service Worker cache has been bumped to V37. If the installed PWA still shows the old version, open the site once in Chrome while online, then close and reopen the app.
+
+Root cause fixed:
+The hidden compatibility controls were located after the main inline script. The script failed at pageUpload.addEventListener because pageUpload was null, so the fullscreen handler later in that script was never registered. V37 moves the compatibility controls before the script and registers a robust fullscreen/focus fallback.
+
+Do not replace the root index.html: that file is the story catalogue.

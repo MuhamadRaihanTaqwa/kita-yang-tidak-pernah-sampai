@@ -1,9 +1,12 @@
 <!doctype html>
 <!DOCTYPE html>
 
+<!DOCTYPE html>
+
+<!DOCTYPE html>
+
 <html lang="id"><head><meta content="text/html; charset=utf-8" http-equiv="Content-Type"/>
 <meta content="width=device-width,initial-scale=1" name="viewport"/>
-
 <title>Kita yang Tidak Pernah Sampai — R. / Memoirs</title>
 <link href="https://fonts.googleapis.com/" rel="preconnect"/>
 <link crossorigin="" href="https://fonts.gstatic.com/" rel="preconnect"/>
@@ -1511,6 +1514,44 @@ button:focus-visible,select:focus-visible,label:focus-within{outline:2px solid #
     max-height:calc(100vh - 185px);
   }
 }
+</style><style id="v37-focus-fallback-style">
+/* V37 fullscreen fallback for installed PWA windows and browsers that deny Fullscreen API. */
+body.reader-focus { min-height:100dvh !important; overflow:hidden !important; }
+body.reader-focus > .topbar,
+body.reader-focus > .progress-shell,
+body.reader-focus > .floating-jump-nav { display:none !important; }
+body.reader-focus main#top {
+  min-height:100dvh !important;height:100dvh !important;
+  padding:8px 12px 10px !important;display:flex !important;
+  flex-direction:column !important;justify-content:center !important;gap:8px !important;
+}
+body.reader-focus .reader-heading,
+body.reader-focus .usage-note { display:none !important; }
+body.reader-focus .book-stage {
+  width:min(100%,calc((100dvh - 82px)*1.78)) !important;
+  max-width:none !important;margin:auto !important;flex:0 1 auto !important;
+}
+body.reader-focus .book-frame { width:100% !important;padding:clamp(4px,.65vw,9px) !important; }
+body.reader-focus .book-deck {
+  width:100% !important;height:min(82dvh,calc(100vw/1.78)) !important;
+  min-height:0 !important;max-height:82dvh !important;
+}
+body.reader-focus .book-controls {
+  width:min(100%,1280px) !important;flex:0 0 auto !important;
+  margin:6px auto 0 !important;padding:0 4px !important;
+}
+body.reader-focus .book-controls .project-actions { display:flex !important; }
+@media(max-width:640px) {
+  body.reader-focus { overflow:auto !important; }
+  body.reader-focus main#top {
+    height:auto !important;min-height:100dvh !important;padding:8px 6px 12px !important;
+  }
+  body.reader-focus .book-stage { width:100% !important; }
+  body.reader-focus .book-deck {
+    height:clamp(250px,62vw,440px) !important;min-height:0 !important;
+  }
+  body.reader-focus .book-controls { flex-wrap:wrap !important;justify-content:center !important; }
+}
 </style></head>
 <body class="public-reader reader-mode">
 <header class="topbar">
@@ -1851,11 +1892,31 @@ button:focus-visible,select:focus-visible,label:focus-within{outline:2px solid #
 <button aria-label="Bab berikutnya" class="arrow-btn" id="nextBtn" onclick="turnBook(1)" type="button">→</button>
 </div>
 <div class="control-group project-actions"><a aria-label="Kembali ke rak cerita" class="back-to-library" href="../../index.html">← Kembali ke rak</a><button aria-label="Masuk layar penuh" class="fullscreen-btn" id="fullscreenBtn" type="button">⛶ Layar penuh</button></div></div>
-
-<p class="usage-note">Klik slot untuk mengganti foto. Atur Lebar, Tinggi, dan perataan untuk mengubah ukuran placeholder; X/Y/Zoom mengatur framing di dalamnya. Gunakan Tampilkan utuh untuk arsip/chat, Isi bidang untuk foto lanskap. Setiap foto dapat memakai komposisi berbeda.</p>
 </main>
 <div aria-live="polite" class="toast" id="toast" role="status">Spotify player ditambahkan: Tentang Perasaanku — Artis</div>
-<script id="saved-project-state" type="application/json">{"version":15,"memory":{"0":{"slots":{"left":{"x":50,"y":50,"zoom":100,"fit":"cover","width":97,"height":260,"align":"center"},"right":{"x":50,"y":64,"zoom":100,"fit":"cover","width":45,"height":150,"align":"flex-end"}},"palette":{"h":209.79041567611384,"s":49.63547499228294,"label":"warna dari foto"},"theme":"auto"},"1":{"slots":{"left":{"x":50,"y":83,"zoom":100,"fit":"cover","width":97,"height":213,"align":"center"},"right":{"x":50,"y":57,"zoom":100,"fit":"cover","width":45,"height":150,"align":"flex-end"}},"palette":{"h":210.34333942297891,"s":42.15097809815293,"label":"warna dari foto"},"theme":"auto"},"2":{"slots":{"left":{"x":50,"y":91,"zoom":100,"fit":"cover","width":95,"height":226,"align":"center"},"right":{"x":50,"y":84,"zoom":100,"fit":"cover","width":45,"height":150,"align":"flex-end"}},"palette":{"h":27.170932396097808,"s":40.91276979375099,"label":"warna dari foto"},"theme":"auto"},"3":{"slots":{"left":{"x":50,"y":31,"zoom":100,"fit":"cover","width":97,"height":260,"align":"center"},"right":{"x":49.5199853515625,"y":50.119998168945315,"zoom":100,"fit":"cover","width":45,"height":150,"align":"flex-end"}},"palette":{"h":21.86284505009883,"s":18,"label":"warna dari foto"},"theme":"auto"},"4":{"slots":{"left":{"x":50,"y":91,"zoom":100,"fit":"cover","width":97,"height":260,"align":"center"},"right":{"x":50,"y":50,"zoom":100,"fit":"cover","width":55,"height":178,"align":"flex-end"}},"palette":{"h":332.31631682059384,"s":18,"label":"warna dari foto"},"theme":"auto"},"5":{"slots":{"left":{"x":50,"y":50,"zoom":100,"fit":"cover","width":101,"height":109,"align":"center"}}},"6":{"slots":{"right":{"x":50,"y":50,"zoom":100,"fit":"contain","width":53,"height":345,"align":"flex-end"},"left":{"x":36,"y":3,"zoom":100,"fit":"cover","width":100,"height":260,"align":"center"}},"palette":{"h":184.80783250924608,"s":33.03376481845445,"label":"warna dari foto"},"theme":"auto"},"7":{"slots":{"left":{"x":50,"y":50,"zoom":100,"fit":"contain","width":94,"height":300,"align":"center"},"right":{"x":50,"y":50,"zoom":100,"fit":"contain","width":72,"height":280,"align":"flex-end"}}},"8":{"slots":{"left":{"x":50,"y":58,"zoom":100,"fit":"cover","width":97,"height":260,"align":"center"},"right":{"x":50,"y":50,"zoom":100,"fit":"cover","width":45,"height":150,"align":"flex-end"}},"palette":{"h":26.83797603323028,"s":26.3917953844666,"label":"warna dari foto"},"theme":"auto"},"9":{"slots":{"left":{"x":50,"y":47,"zoom":100,"fit":"cover","width":67,"height":314,"align":"center"},"right":{"x":50,"y":52,"zoom":100,"fit":"cover","width":45,"height":178,"align":"flex-end"}},"palette":{"h":224.9736459553023,"s":39.49689347537085,"label":"warna dari foto"},"theme":"auto"},"10":{"slots":{"left":{"x":50,"y":50,"zoom":100,"fit":"cover","width":96,"height":270,"align":"center"},"right":{"x":50,"y":72,"zoom":100,"fit":"cover","width":43,"height":226,"align":"flex-end"}}},"11":{"slots":{"left":{"x":50,"y":50,"zoom":100,"fit":"cover","width":67,"height":314,"align":"center"},"right":{"x":50,"y":50,"zoom":100,"fit":"cover","width":43,"height":381,"align":"flex-end"}},"palette":{"h":220.37669729321323,"s":33.66965705956988,"label":"warna dari foto"},"theme":"auto"},"12":{"slots":{"left":{"x":50,"y":36,"zoom":100,"fit":"cover","width":97,"height":260,"align":"center"},"right":{"x":50,"y":100,"zoom":100,"fit":"cover","width":45,"height":150,"align":"flex-end"}},"palette":{"h":27.170932396097808,"s":40.91276979375099,"label":"warna dari foto"},"theme":"auto"},"13":{"slots":{"left":{"x":50,"y":50,"zoom":100,"fit":"cover","width":97,"height":260,"align":"center"},"right":{"x":50,"y":50,"zoom":100,"fit":"cover","width":88,"height":360,"align":"center"}},"palette":{"h":26.536369100235223,"s":18,"label":"warna dari foto"},"theme":"auto"}},"lastSlotByPage":{"0":"right","1":"left","2":"left","3":"right","4":"left","5":"left","6":"right","7":"left","8":"right","9":"left","10":"right","11":"right","12":"left","13":"right"},"activeIndex":2,"selectedPhoto":{"index":2,"slot":"left"}}</script><script>
+<script id="saved-project-state" type="application/json">{"version":15,"memory":{"0":{"slots":{"left":{"x":50,"y":50,"zoom":100,"fit":"cover","width":97,"height":260,"align":"center"},"right":{"x":50,"y":64,"zoom":100,"fit":"cover","width":45,"height":150,"align":"flex-end"}},"palette":{"h":209.79041567611384,"s":49.63547499228294,"label":"warna dari foto"},"theme":"auto"},"1":{"slots":{"left":{"x":50,"y":83,"zoom":100,"fit":"cover","width":97,"height":213,"align":"center"},"right":{"x":50,"y":57,"zoom":100,"fit":"cover","width":45,"height":150,"align":"flex-end"}},"palette":{"h":210.34333942297891,"s":42.15097809815293,"label":"warna dari foto"},"theme":"auto"},"2":{"slots":{"left":{"x":50,"y":91,"zoom":100,"fit":"cover","width":95,"height":226,"align":"center"},"right":{"x":50,"y":84,"zoom":100,"fit":"cover","width":45,"height":150,"align":"flex-end"}},"palette":{"h":27.170932396097808,"s":40.91276979375099,"label":"warna dari foto"},"theme":"auto"},"3":{"slots":{"left":{"x":50,"y":31,"zoom":100,"fit":"cover","width":97,"height":260,"align":"center"},"right":{"x":49.5199853515625,"y":50.119998168945315,"zoom":100,"fit":"cover","width":45,"height":150,"align":"flex-end"}},"palette":{"h":21.86284505009883,"s":18,"label":"warna dari foto"},"theme":"auto"},"4":{"slots":{"left":{"x":50,"y":91,"zoom":100,"fit":"cover","width":97,"height":260,"align":"center"},"right":{"x":50,"y":50,"zoom":100,"fit":"cover","width":55,"height":178,"align":"flex-end"}},"palette":{"h":332.31631682059384,"s":18,"label":"warna dari foto"},"theme":"auto"},"5":{"slots":{"left":{"x":50,"y":50,"zoom":100,"fit":"cover","width":101,"height":109,"align":"center"}}},"6":{"slots":{"right":{"x":50,"y":50,"zoom":100,"fit":"contain","width":53,"height":345,"align":"flex-end"},"left":{"x":36,"y":3,"zoom":100,"fit":"cover","width":100,"height":260,"align":"center"}},"palette":{"h":184.80783250924608,"s":33.03376481845445,"label":"warna dari foto"},"theme":"auto"},"7":{"slots":{"left":{"x":50,"y":50,"zoom":100,"fit":"contain","width":94,"height":300,"align":"center"},"right":{"x":50,"y":50,"zoom":100,"fit":"contain","width":72,"height":280,"align":"flex-end"}}},"8":{"slots":{"left":{"x":50,"y":58,"zoom":100,"fit":"cover","width":97,"height":260,"align":"center"},"right":{"x":50,"y":50,"zoom":100,"fit":"cover","width":45,"height":150,"align":"flex-end"}},"palette":{"h":26.83797603323028,"s":26.3917953844666,"label":"warna dari foto"},"theme":"auto"},"9":{"slots":{"left":{"x":50,"y":47,"zoom":100,"fit":"cover","width":67,"height":314,"align":"center"},"right":{"x":50,"y":52,"zoom":100,"fit":"cover","width":45,"height":178,"align":"flex-end"}},"palette":{"h":224.9736459553023,"s":39.49689347537085,"label":"warna dari foto"},"theme":"auto"},"10":{"slots":{"left":{"x":50,"y":50,"zoom":100,"fit":"cover","width":96,"height":270,"align":"center"},"right":{"x":50,"y":72,"zoom":100,"fit":"cover","width":43,"height":226,"align":"flex-end"}}},"11":{"slots":{"left":{"x":50,"y":50,"zoom":100,"fit":"cover","width":67,"height":314,"align":"center"},"right":{"x":50,"y":50,"zoom":100,"fit":"cover","width":43,"height":381,"align":"flex-end"}},"palette":{"h":220.37669729321323,"s":33.66965705956988,"label":"warna dari foto"},"theme":"auto"},"12":{"slots":{"left":{"x":50,"y":36,"zoom":100,"fit":"cover","width":97,"height":260,"align":"center"},"right":{"x":50,"y":100,"zoom":100,"fit":"cover","width":45,"height":150,"align":"flex-end"}},"palette":{"h":27.170932396097808,"s":40.91276979375099,"label":"warna dari foto"},"theme":"auto"},"13":{"slots":{"left":{"x":50,"y":50,"zoom":100,"fit":"cover","width":97,"height":260,"align":"center"},"right":{"x":50,"y":50,"zoom":100,"fit":"cover","width":88,"height":360,"align":"center"}},"palette":{"h":26.536369100235223,"s":18,"label":"warna dari foto"},"theme":"auto"}},"lastSlotByPage":{"0":"right","1":"left","2":"left","3":"right","4":"left","5":"left","6":"right","7":"left","8":"right","9":"left","10":"right","11":"right","12":"left","13":"right"},"activeIndex":2,"selectedPhoto":{"index":2,"slot":"left"}}</script><div aria-hidden="true" hidden="" id="publicReaderCompat" inert="">
+<select id="themeSelect"><option selected="" value="auto">Auto</option><option value="sea">Sea</option></select>
+<input id="intensity" max="100" min="20" type="range" value="70"/>
+<select id="uploadSlot"><option selected="" value="left">Left</option><option value="right">Right</option></select>
+<input accept="image/*" id="pageUpload" type="file"/>
+<span id="editorStatus"></span>
+<button id="removePhotoBtn" type="button"></button>
+<button id="removeSlotBtn" type="button"></button>
+<button id="restoreSlotBtn" type="button"></button>
+<button id="saveProjectBtn" type="button"></button>
+<input id="photoPosX" max="100" min="0" type="range" value="50"/>
+<input id="photoPosY" max="100" min="0" type="range" value="50"/>
+<input id="photoZoom" max="220" min="100" type="range" value="100"/>
+<select id="fitSelect"><option selected="" value="cover">Cover</option><option value="contain">Contain</option></select>
+<button id="resetPhotoPosition" type="button"></button>
+<input id="slotWidth" max="100" min="20" type="range" value="97"/>
+<input id="slotHeight" max="460" min="90" type="range" value="260"/>
+<select id="slotAlign"><option selected="" value="center">Center</option><option value="flex-start">Start</option><option value="flex-end">End</option></select>
+<button aria-pressed="false" id="layoutModeBtn" type="button"></button>
+<button id="addSongBtn" type="button"></button>
+<span id="layoutHint"></span>
+</div>
+<script>
 (function(){
 "use strict";
 const themes={
@@ -2708,51 +2769,68 @@ uploadSlot.value=selectedPhoto.slot||"left";
 applyAtmosphere(startupIndex);updateControls();
 })();
 
-(function(){
- const btn=document.getElementById("fullscreenBtn");
- if(!btn)return;
- function syncLabel(){
-  const active=!!document.fullscreenElement;
-  btn.textContent=active?"↙ Keluar layar penuh":"⛶ Layar penuh";
-  btn.setAttribute("aria-label",active?"Keluar dari layar penuh":"Masuk layar penuh");
- }
- btn.addEventListener("click", async function(){
-  try{
-   if(!document.fullscreenElement){
-    await document.documentElement.requestFullscreen();
-    window.scrollTo({top:0,behavior:"instant"});
-   }else{
-    await document.exitFullscreen();
-   }
-   syncLabel();
-  }catch(error){
-   btn.textContent="Fullscreen tidak tersedia";
-   setTimeout(syncLabel,1800);
-  }
- });
- document.addEventListener("fullscreenchange",syncLabel);
- syncLabel();
-})();
 </script>
-<div aria-hidden="true" hidden="" id="publicReaderCompat" inert="">
-<select id="themeSelect"><option selected="" value="auto">Auto</option><option value="sea">Sea</option></select>
-<input id="intensity" max="100" min="20" type="range" value="70"/>
-<select id="uploadSlot"><option selected="" value="left">Left</option><option value="right">Right</option></select>
-<input accept="image/*" id="pageUpload" type="file"/>
-<span id="editorStatus"></span>
-<button id="removePhotoBtn" type="button"></button>
-<button id="removeSlotBtn" type="button"></button>
-<button id="restoreSlotBtn" type="button"></button>
-<button id="saveProjectBtn" type="button"></button>
-<input id="photoPosX" max="100" min="0" type="range" value="50"/>
-<input id="photoPosY" max="100" min="0" type="range" value="50"/>
-<input id="photoZoom" max="220" min="100" type="range" value="100"/>
-<select id="fitSelect"><option selected="" value="cover">Cover</option><option value="contain">Contain</option></select>
-<button id="resetPhotoPosition" type="button"></button>
-<input id="slotWidth" max="100" min="20" type="range" value="97"/>
-<input id="slotHeight" max="460" min="90" type="range" value="260"/>
-<select id="slotAlign"><option selected="" value="center">Center</option><option value="flex-start">Start</option><option value="flex-end">End</option></select>
-<button aria-pressed="false" id="layoutModeBtn" type="button"></button>
-<button id="addSongBtn" type="button"></button>
-<span id="layoutHint"></span>
-</div></body></html>
+<script id="v37-fullscreen-fallback">
+(() => {
+  "use strict";
+  const originalButton = document.getElementById("fullscreenBtn");
+  if (!originalButton) return;
+
+  const button = originalButton.cloneNode(true);
+  originalButton.replaceWith(button);
+  let focusFallback = false;
+
+  function active() {
+    return Boolean(document.fullscreenElement) || focusFallback;
+  }
+  function sync() {
+    const on = active();
+    button.textContent = on ? "↙ Keluar layar penuh" : "⛶ Layar penuh";
+    button.setAttribute("aria-label", on ? "Keluar dari layar penuh" : "Masuk layar penuh");
+    button.setAttribute("aria-pressed", on ? "true" : "false");
+  }
+  async function enter() {
+    focusFallback = false;
+    document.body.classList.remove("reader-focus");
+    try {
+      const target = document.documentElement;
+      if (document.fullscreenEnabled && typeof target.requestFullscreen === "function") {
+        await target.requestFullscreen({navigationUI: "hide"});
+      } else {
+        throw new Error("Fullscreen API tidak tersedia");
+      }
+    } catch (error) {
+      focusFallback = true;
+      document.body.classList.add("reader-focus");
+    }
+    sync();
+  }
+  async function leave() {
+    if (document.fullscreenElement && typeof document.exitFullscreen === "function") {
+      try { await document.exitFullscreen(); } catch (error) {}
+    }
+    focusFallback = false;
+    document.body.classList.remove("reader-focus");
+    sync();
+  }
+
+  button.addEventListener("click", () => {
+    if (active()) leave();
+    else enter();
+  });
+  document.addEventListener("fullscreenchange", sync);
+  document.addEventListener("fullscreenerror", () => {
+    focusFallback = true;
+    document.body.classList.add("reader-focus");
+    sync();
+  });
+  document.addEventListener("keydown", event => {
+    if (event.key === "Escape" && focusFallback) {
+      focusFallback = false;
+      document.body.classList.remove("reader-focus");
+      sync();
+    }
+  });
+  sync();
+})();
+</script></body></html>
