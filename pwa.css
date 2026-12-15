@@ -1,0 +1,25 @@
+.pwa-install-btn {
+  display:inline-flex;align-items:center;justify-content:center;gap:8px;
+  min-height:36px;padding:8px 12px;border:1px solid rgba(201,164,126,.62);
+  border-radius:3px;background:rgba(201,164,126,.08);color:#ead9bf;
+  font:600 9px/1.2 Arial,Helvetica,sans-serif;letter-spacing:.12em;
+  text-transform:uppercase;cursor:pointer;white-space:nowrap;
+  transition:background .2s,border-color .2s,transform .2s
+}
+.pwa-install-btn:hover{background:rgba(201,164,126,.17);border-color:#d7b58d;transform:translateY(-1px)}
+.pwa-install-btn[hidden]{display:none!important}
+.pwa-install-btn .pwa-install-icon{font-size:13px;line-height:1}
+.pwa-help-backdrop{position:fixed;inset:0;z-index:5000;display:none;place-items:center;padding:18px;background:rgba(3,9,11,.72);backdrop-filter:blur(8px)}
+.pwa-help-backdrop.is-open{display:grid}
+.pwa-help-dialog{width:min(480px,100%);padding:26px 24px 22px;border:1px solid rgba(201,164,126,.48);border-radius:8px;background:#101d20;color:#eee7d8;box-shadow:0 24px 70px rgba(0,0,0,.48)}
+.pwa-help-dialog h2{font:italic 27px/1.1 Georgia,serif;font-weight:400;margin:0 28px 10px 0}
+.pwa-help-dialog p{font:13px/1.7 Georgia,serif;color:#b7c0b8;margin:0 0 14px}
+.pwa-help-dialog ol{margin:0 0 18px;padding-left:20px;color:#e3dfd2;font:12px/1.8 Arial,sans-serif}
+.pwa-help-dialog .pwa-close{float:right;border:1px solid rgba(230,218,195,.25);background:transparent;color:#ddd0b7;border-radius:50%;width:30px;height:30px;cursor:pointer}
+.pwa-help-dialog .pwa-note{font:10px/1.6 Arial,sans-serif;color:#87978f;border-top:1px solid rgba(230,218,195,.13);padding-top:12px;margin-top:12px}
+.pwa-toast{position:fixed;left:50%;bottom:24px;z-index:5001;transform:translate(-50%,18px);opacity:0;pointer-events:none;transition:opacity .2s,transform .2s;background:#142428;border:1px solid rgba(201,164,126,.4);color:#eee7d8;padding:11px 15px;border-radius:4px;font:11px/1.45 Arial,sans-serif;box-shadow:0 12px 32px rgba(0,0,0,.3);max-width:calc(100vw - 32px);text-align:center}
+.pwa-toast.is-visible{opacity:1;transform:translate(-50%,0)}
+@media(max-width:560px){
+  .pwa-install-btn{min-height:34px;padding:7px 9px;font-size:8px;letter-spacing:.08em}
+  .pwa-help-dialog{padding:23px 19px 18px}
+}
