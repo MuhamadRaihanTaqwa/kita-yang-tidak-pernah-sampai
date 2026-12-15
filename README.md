@@ -1,4 +1,4 @@
-# R. / Memoirs — V34 PWA package
+# R. / Memoirs — V35 PWA package
 
 ## Included structure
 
@@ -19,7 +19,7 @@ stories/
     index.html
 ```
 
-## What changed in V34
+## What changed in V35
 
 - Added installable PWA manifest and app icons.
 - Added "Pasang aplikasi" button and installation instructions for iOS, Android, and desktop browsers.
@@ -64,3 +64,11 @@ Open the catalogue in Safari, tap Share, select Add to Home Screen, and confirm.
 
 ## Maintenance
 Increment the cache version in `sw.js` when publishing a new release so older shell caches can be replaced.
+
+
+## V35 reader refinements
+
+- Added a visible "Kembali ke rak" link in the reader header.
+- In browser fullscreen and focus mode, story photographs use `object-fit: contain` so the full photo remains visible.
+- The normal reader retains the saved photo framing; only fullscreen/focus mode changes to contain.
+- Service worker cache version was bumped to V35 so the updated reader can replace the old cached shell.

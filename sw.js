@@ -1,4 +1,4 @@
-const VERSION = "r-memoirs-v34";
+const VERSION = "r-memoirs-v35";
 const SHELL_CACHE = `${VERSION}-shell`;
 const PAGE_CACHE = `${VERSION}-pages`;
 const ROOT = new URL(self.registration.scope);
