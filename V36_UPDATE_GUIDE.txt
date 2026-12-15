@@ -1,0 +1,19 @@
+R. / Memoirs — V36 Public Reader update
+
+Extract this archive into the ROOT of your existing GitHub repository:
+kita-yang-tidak-pernah-sampai
+
+Allow Windows to replace these two files:
+1. stories/kita-yang-tidak-pernah-sampai/index.html
+2. sw.js
+
+Do not copy the reader HTML to the repository root. The root index.html is the story catalogue.
+
+Then open GitHub Desktop:
+1. Confirm the changed files are the story reader index.html and sw.js.
+2. Commit with message: V36 public reader — remove editor controls.
+3. Push origin.
+4. Wait for GitHub Pages deployment to succeed.
+5. Test the story URL in an Incognito window. Close and reopen the installed PWA to refresh it.
+
+The authoring/master HTML is not included in this update. Keep it separately for future edits.
